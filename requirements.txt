@@ -1,0 +1,18 @@
+# Core data processing
+pandas==2.2.2
+numpy==1.26.4
+pyarrow==16.0.0
+
+# SQL engine (in-process, reads Parquet directly)
+duckdb==0.10.3
+
+# Dashboard
+plotly==5.22.0
+
+# Dev / testing
+pytest==8.2.0
+pytest-cov==5.0.0
+
+# Notebooks (optional)
+jupyter==1.0.0
+ipywidgets==8.1.2
