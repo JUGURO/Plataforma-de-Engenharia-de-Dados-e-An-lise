@@ -136,7 +136,7 @@ Queries disponíveis em `sql/queries.sql`, compatíveis com **DuckDB, PostgreSQL
 ### 1. Instalar dependências
 
 ```bash
-git clone https://github.com/seu-usuario/data-platform.git
+git clone https://github.com/JUGURO/data-platform.git
 cd data-platform
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
